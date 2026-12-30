@@ -1,0 +1,7 @@
+.venv
+data
+results
+figures
+artifacts/model
+artifacts/onnx/model.onnx
+.git

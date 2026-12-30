@@ -1,0 +1,7 @@
+{
+  "modernbert_full_accuracy": 0.9340909090909091,
+  "tfidf_full_accuracy": 0.887987012987013,
+  "labels_per_intent_full": 116.9090909090909,
+  "modernbert_labels_per_intent_to_match_tfidf_full": 43.49419075093871,
+  "labeling_reduction_vs_tfidf": 0.6279657089733082
+}

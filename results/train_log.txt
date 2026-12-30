@@ -1,0 +1,156 @@
+[train] device=cuda bf16=True
+[train] seed=0 fraction=1.0
+Some weights of ModernBertForSequenceClassification were not initialized from the model checkpoint at answerdotai/ModernBERT-base and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+You're using a PreTrainedTokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+  step 141/1128 loss=0.8183 val_acc=0.7842
+  step 282/1128 loss=0.2484 val_acc=0.8821
+  step 423/1128 loss=0.0708 val_acc=0.8941
+  step 564/1128 loss=0.0264 val_acc=0.9121
+  step 705/1128 loss=0.0041 val_acc=0.9221
+  step 846/1128 loss=0.0015 val_acc=0.9181
+  step 987/1128 loss=0.0027 val_acc=0.9261
+  step 1128/1128 loss=0.0008 val_acc=0.9221
+[train] done n=9002 test_acc=0.9328 macro_f1=0.9332 time=131s
+[train] seed=0 fraction=0.5
+Some weights of ModernBertForSequenceClassification were not initialized from the model checkpoint at answerdotai/ModernBERT-base and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+  step 70/564 loss=2.0578 val_acc=0.4995
+  step 140/564 loss=0.7654 val_acc=0.8282
+  step 210/564 loss=0.1660 val_acc=0.8711
+  step 280/564 loss=0.1345 val_acc=0.8771
+  step 350/564 loss=0.0143 val_acc=0.8821
+  step 420/564 loss=0.0116 val_acc=0.9031
+  step 490/564 loss=0.0246 val_acc=0.9131
+  step 560/564 loss=0.0054 val_acc=0.9131
+  step 564/564 loss=0.0028 val_acc=0.9141
+[train] done n=4498 test_acc=0.9166 macro_f1=0.9166 time=62s
+[train] seed=0 fraction=0.25
+Some weights of ModernBertForSequenceClassification were not initialized from the model checkpoint at answerdotai/ModernBERT-base and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+  step 37/300 loss=3.7881 val_acc=0.1479
+  step 74/300 loss=1.3816 val_acc=0.6284
+  step 111/300 loss=1.1042 val_acc=0.7632
+  step 148/300 loss=0.1667 val_acc=0.8212
+  step 185/300 loss=0.0342 val_acc=0.8322
+  step 222/300 loss=0.0136 val_acc=0.8342
+  step 259/300 loss=0.0170 val_acc=0.8501
+  step 296/300 loss=0.0042 val_acc=0.8571
+  step 300/300 loss=0.0044 val_acc=0.8561
+[train] done n=2248 test_acc=0.8617 macro_f1=0.8613 time=37s
+[train] seed=0 fraction=0.1
+Some weights of ModernBertForSequenceClassification were not initialized from the model checkpoint at answerdotai/ModernBERT-base and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+  step 37/300 loss=3.8091 val_acc=0.1249
+  step 74/300 loss=0.9350 val_acc=0.5694
+  step 111/300 loss=0.0759 val_acc=0.6623
+  step 148/300 loss=0.0231 val_acc=0.6943
+  step 185/300 loss=0.0024 val_acc=0.7343
+  step 222/300 loss=0.0023 val_acc=0.7582
+  step 259/300 loss=0.0008 val_acc=0.7483
+  step 296/300 loss=0.0008 val_acc=0.7463
+  step 300/300 loss=0.0007 val_acc=0.7512
+[train] done n=900 test_acc=0.7607 macro_f1=0.7584 time=37s
+[train] seed=0 fraction=0.05
+Some weights of ModernBertForSequenceClassification were not initialized from the model checkpoint at answerdotai/ModernBERT-base and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+  step 37/300 loss=2.4573 val_acc=0.2028
+  step 74/300 loss=0.0885 val_acc=0.4785
+  step 111/300 loss=0.0027 val_acc=0.5514
+  step 148/300 loss=0.0004 val_acc=0.5594
+  step 185/300 loss=0.0004 val_acc=0.5614
+  step 222/300 loss=0.0003 val_acc=0.5674
+  step 259/300 loss=0.0002 val_acc=0.5684
+  step 296/300 loss=0.0003 val_acc=0.5694
+  step 300/300 loss=0.0000 val_acc=0.5684
+[train] done n=451 test_acc=0.5487 macro_f1=0.5373 time=39s
+[train] seed=0 fraction=0.02
+Some weights of ModernBertForSequenceClassification were not initialized from the model checkpoint at answerdotai/ModernBERT-base and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+  step 37/300 loss=0.3392 val_acc=0.1788
+  step 74/300 loss=0.0010 val_acc=0.2847
+  step 111/300 loss=0.0002 val_acc=0.3247
+  step 148/300 loss=0.0001 val_acc=0.3277
+  step 185/300 loss=0.0001 val_acc=0.3257
+  step 222/300 loss=0.0000 val_acc=0.3257
+  step 259/300 loss=0.0001 val_acc=0.3277
+  step 296/300 loss=0.0001 val_acc=0.3277
+  step 300/300 loss=0.0000 val_acc=0.3287
+[train] done n=178 test_acc=0.3295 macro_f1=0.3223 time=37s
+[train] seed=1 fraction=1.0
+Some weights of ModernBertForSequenceClassification were not initialized from the model checkpoint at answerdotai/ModernBERT-base and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+  step 141/1128 loss=0.7582 val_acc=0.7532
+  step 282/1128 loss=0.1362 val_acc=0.8841
+  step 423/1128 loss=0.5079 val_acc=0.8991
+  step 564/1128 loss=0.0028 val_acc=0.8961
+  step 705/1128 loss=0.0871 val_acc=0.9051
+  step 846/1128 loss=0.0022 val_acc=0.9101
+  step 987/1128 loss=0.0028 val_acc=0.9201
+  step 1128/1128 loss=0.0003 val_acc=0.9181
+[train] done n=9002 test_acc=0.9354 macro_f1=0.9353 time=125s
+[train] seed=1 fraction=0.5
+Some weights of ModernBertForSequenceClassification were not initialized from the model checkpoint at answerdotai/ModernBERT-base and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+  step 70/564 loss=1.7837 val_acc=0.4775
+  step 140/564 loss=0.5047 val_acc=0.8092
+  step 210/564 loss=0.0894 val_acc=0.8661
+  step 280/564 loss=0.0176 val_acc=0.8731
+  step 350/564 loss=0.0279 val_acc=0.8861
+  step 420/564 loss=0.0161 val_acc=0.8841
+  step 490/564 loss=0.0134 val_acc=0.8951
+  step 560/564 loss=0.0110 val_acc=0.9021
+  step 564/564 loss=0.0026 val_acc=0.9021
+[train] done n=4498 test_acc=0.9130 macro_f1=0.9131 time=65s
+[train] seed=1 fraction=0.25
+Some weights of ModernBertForSequenceClassification were not initialized from the model checkpoint at answerdotai/ModernBERT-base and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+  step 37/300 loss=3.9551 val_acc=0.0959
+  step 74/300 loss=1.8395 val_acc=0.4955
+  step 111/300 loss=1.1133 val_acc=0.6843
+  step 148/300 loss=0.7815 val_acc=0.7622
+  step 185/300 loss=0.2970 val_acc=0.7942
+  step 222/300 loss=0.1070 val_acc=0.7982
+  step 259/300 loss=0.0262 val_acc=0.8292
+  step 296/300 loss=0.0077 val_acc=0.8392
+  step 300/300 loss=0.0140 val_acc=0.8382
+[train] done n=2248 test_acc=0.8419 macro_f1=0.8410 time=37s
+[train] seed=1 fraction=0.1
+Some weights of ModernBertForSequenceClassification were not initialized from the model checkpoint at answerdotai/ModernBERT-base and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+  step 37/300 loss=3.6421 val_acc=0.1628
+  step 74/300 loss=0.4320 val_acc=0.5904
+  step 111/300 loss=0.0787 val_acc=0.6713
+  step 148/300 loss=0.0071 val_acc=0.6943
+  step 185/300 loss=0.0011 val_acc=0.7213
+  step 222/300 loss=0.0007 val_acc=0.7383
+  step 259/300 loss=0.0007 val_acc=0.7353
+  step 296/300 loss=0.0007 val_acc=0.7353
+  step 300/300 loss=0.0009 val_acc=0.7373
+[train] done n=900 test_acc=0.7484 macro_f1=0.7472 time=36s
+[train] seed=1 fraction=0.05
+Some weights of ModernBertForSequenceClassification were not initialized from the model checkpoint at answerdotai/ModernBERT-base and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+  step 37/300 loss=3.2014 val_acc=0.1329
+  step 74/300 loss=0.0535 val_acc=0.4146
+  step 111/300 loss=0.0043 val_acc=0.4905
+  step 148/300 loss=0.0005 val_acc=0.5245
+  step 185/300 loss=0.0004 val_acc=0.5255
+  step 222/300 loss=0.0002 val_acc=0.5345
+  step 259/300 loss=0.0002 val_acc=0.5395
+  step 296/300 loss=0.0002 val_acc=0.5375
+  step 300/300 loss=0.0000 val_acc=0.5385
+[train] done n=451 test_acc=0.5292 macro_f1=0.5220 time=37s
+[train] seed=1 fraction=0.02
+Some weights of ModernBertForSequenceClassification were not initialized from the model checkpoint at answerdotai/ModernBERT-base and are newly initialized: ['classifier.bias', 'classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+  step 37/300 loss=0.5723 val_acc=0.1528
+  step 74/300 loss=0.0008 val_acc=0.2757
+  step 111/300 loss=0.0002 val_acc=0.2787
+  step 148/300 loss=0.0001 val_acc=0.2767
+  step 185/300 loss=0.0001 val_acc=0.2777
+  step 222/300 loss=0.0000 val_acc=0.2807
+  step 259/300 loss=0.0001 val_acc=0.2787
+  step 296/300 loss=0.0001 val_acc=0.2757
+  step 300/300 loss=0.0000 val_acc=0.2767
+[train] done n=178 test_acc=0.3003 macro_f1=0.2863 time=38s
