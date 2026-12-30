@@ -3,7 +3,7 @@
 **A label-efficiency study on Banking77: fine-tuned ModernBERT vs. a tuned TF-IDF baseline across six labeling budgets, with calibration, error analysis and a 4.6 ms INT8 ONNX service.**
 
 [![CI](https://github.com/erikotoz/banking77-label-efficiency/actions/workflows/ci.yml/badge.svg)](https://github.com/erikotoz/banking77-label-efficiency/actions/workflows/ci.yml)
-![Python](https://img.shields.io/badge/python-3.10%2B-blue)
+![Python](https://img.shields.io/badge/python-3.12%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
 Labeling is usually the most expensive part of shipping an intent classifier for a support chatbot. This project asks how many labeled examples per intent you need before a fine-tuned transformer pays off over a linear model, and what it takes to deploy the result.
